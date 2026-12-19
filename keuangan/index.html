@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1b1040">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Laporan">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>Laporan Keuangan Tiga Cabang</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="bg"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
+
+<!-- MASUK -->
+<section id="masuk" class="layar">
+  <div class="kartu-masuk kaca">
+    <img src="icon-192.png" class="logo" alt="">
+    <h1>Laporan Keuangan</h1>
+    <p class="sub">Andrian · Delvino · DF</p>
+    <div class="peran" id="pilihPeran">
+      <button class="btn-peran aktif" data-p="pemilik"><b>Pemilik</b><small>Semua laporan</small></button>
+      <button class="btn-peran" data-p="supervisor"><b>Supervisor</b><small>Kas & bank harian</small></button>
+      <button class="btn-peran" data-p="gudang"><b>Kepala Gudang</b><small>Penjualan & pelanggan</small></button>
+    </div>
+    <input id="sandi" type="password" placeholder="Sandi" autocomplete="current-password">
+    <label class="ingat"><input type="checkbox" id="ingat" checked> Ingat di perangkat ini</label>
+    <button id="btnMasuk" class="btn utama">Masuk</button>
+    <p id="pesanMasuk" class="pesan"></p>
+  </div>
+</section>
+
+<!-- APP -->
+<section id="app" class="layar" hidden>
+  <header class="atas kaca">
+    <div class="judul"><img src="icon-192.png" alt=""><div><b id="judulApp">Laporan Keuangan</b><small id="infoData">-</small></div></div>
+    <div class="kontrol">
+      <div class="seg" id="segCabang"></div>
+      <select id="selPeriode" class="pil">
+        <option value="1">Bulan ini</option><option value="3">3 bulan</option>
+        <option value="6" selected>6 bulan</option><option value="12">12 bulan</option>
+      </select>
+      <div class="seg kecil" id="segGrafik"><button data-g="bar" class="aktif">Bar</button><button data-g="line">Line</button></div>
+      <button class="btn ikon" id="btnSegar" title="Ambil data terbaru">⟳</button>
+      <button class="btn ikon" id="btnKeluar" title="Keluar">⎋</button>
+    </div>
+  </header>
+  <nav class="tab kaca" id="tab"></nav>
+  <main id="isi"></main>
+  <footer class="kaki">Data dari Accurate (salinan snapshot) · dikunci sandi</footer>
+</section>
+
+<div id="muat" class="muat" hidden><div class="kaca"><span class="spin"></span><b id="muatTeks">Memuat data…</b></div></div>
+<div id="lembar" class="lembar" hidden><div class="kaca isi-lembar"><button class="tutup" id="tutupLembar">✕</button><div id="isiLembar"></div></div></div>
+
+<script src="../chart.umd.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
