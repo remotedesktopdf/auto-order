@@ -1,0 +1,16 @@
+{
+ "name": "Laporan Keuangan Tiga Cabang",
+ "short_name": "Laporan",
+ "description": "Laporan keuangan, penjualan, pelanggan, kas & bank, neraca, dan cek kecurangan Andrian, Delvino, DF.",
+ "start_url": "./",
+ "scope": "./",
+ "id": "./keuangan",
+ "display": "standalone",
+ "background_color": "#0d0a24",
+ "theme_color": "#1b1040",
+ "icons": [
+  {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}
